@@ -1,0 +1,24 @@
+[
+  {
+    "id": "fire",
+    "year": 1000,
+    "requires": [],
+    "exists": false
+  },
+  {
+    "id": "metallurgy",
+    "year": 1200,
+    "requires": [
+      "fire"
+    ],
+    "exists": false
+  },
+  {
+    "id": "industry",
+    "year": 1800,
+    "requires": [
+      "metallurgy"
+    ],
+    "exists": false
+  }
+]
